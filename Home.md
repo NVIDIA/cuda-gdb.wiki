@@ -1,6 +1,6 @@
 Welcome to the cuda-gdb wiki!
 
-The default master branch is a mirror of [Binutils GDB](git://sourceware.org/git/binutils-gdb.git). 
+The default master branch is a mirror of [Binutils GDB](https://sourceware.org/git/binutils-gdb.git). 
 
 To view cuda-gdb source changes on Github, select a development branch starting with the prefix `nvidia-`.
 
